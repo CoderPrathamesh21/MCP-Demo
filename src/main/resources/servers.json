@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "/opt/homebrew/bin/npx",
+      "env": {
+        "PATH": "/opt/homebrew/bin:/usr/bin:/bin"
+      },
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/prathameshchikane/IdeaProjects/mcp",
+        "/Users/prathameshchikane/IdeaProjects/personal_data"
+      ]
+    }
+  }
+}
